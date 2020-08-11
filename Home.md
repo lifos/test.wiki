@@ -2,7 +2,7 @@ Welcome to the test wiki!
 [internal-ref] ddd
 
 
-[[Intro.md|internal-ref]](Intro.md)
+[Intro](Intro.md)
 
 
 # Refactor Fiscozen
