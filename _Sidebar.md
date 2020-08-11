@@ -1,3 +1,2 @@
-* A
-* B
-* C [fd](Home)
+[Home](Home)
+[Intro](Intro)
